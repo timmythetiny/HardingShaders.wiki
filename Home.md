@@ -1,0 +1,1 @@
+Harding Shaders is a collection of custom utility shaders for the Arnold Renderer.  
