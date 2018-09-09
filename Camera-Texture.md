@@ -1,0 +1,3 @@
+![](https://imgur.com/LpSAgCZ.png)
+
+Mimics the use of [render textures](https://docs.unity3d.com/Manual/class-RenderTexture.html) in Unity.  A camera in the scene can be used to texture a surface.  This can be useful to recreate a [camera recursion effect](https://i.ytimg.com/vi/OWnC9tSA3iA/maxresdefault.jpg) or create screens that display alternate viewpoints of your scene without prerendering, such as the large monitors at a sporting event.  
