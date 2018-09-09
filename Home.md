@@ -1,9 +1,9 @@
 See the sidebar or below for details on each of the included shaders. 
 
-[[Stencil|Stencil]]
+[[Camera Texture|Camera Texture]]
 
 [[Cellular|Cellular]]
 
-[[Camera Texture|Camera Texture]]
-
 [[Directional AO|Directional AO]]
+
+[[Stencil|Stencil]]
