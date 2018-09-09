@@ -1,3 +1,4 @@
 See the sidebar or below for details on each of the included shaders. 
 
-[[Stencil Shaders|Stencil Shaders]]
+[[Stencil|Stencil]]
+[[Cellular|Cellular]]
