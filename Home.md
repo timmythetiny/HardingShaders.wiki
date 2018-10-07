@@ -6,4 +6,6 @@ See the sidebar or below for details on each of the included shaders.
 
 [[Directional AO|Directional AO]]
 
+[[Pixelate|Pixelate]]
+
 [[Stencil|Stencil]]
